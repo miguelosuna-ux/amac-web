@@ -107,21 +107,8 @@ Todos los textos cumplen contraste **≥ 4.5:1** (blanco sobre `#1f4e79` = 8.6:1
 - Sin scroll horizontal en 320, 768, 1024 y 1440 px, ni con zoom al 200 %.
 - Modo alto contraste, que también se activa solo con `prefers-contrast: more`.
 
-## Capturas
+<img width="736" height="697" alt="Captura de pantalla 2026-11-27 171948" src="https://github.com/user-attachments/assets/4b97a68d-6988-4754-8eba-aa4861cfc791" />
 
-| Celular (320 px) | Escritorio (1440 px) |
-|---|---|
-| ![Listado de vacantes en celular](img/capturas/index-celular.png) | ![Listado de vacantes en escritorio](img/capturas/index-escritorio.png) |
 
-**Lighthouse – Accessibility:** _pegar captura aquí_ (`img/capturas/lighthouse.png`).
 
-## Cómo verlo en tu computadora
 
-Abre `index.html` en el navegador, o usa la extensión *Live Server* de VS Code.
-
-## Publicar en Vercel
-
-1. vercel.com → *Sign Up* → *Continue with GitHub*.
-2. *Add New… → Project* → elegir `amac-web` → *Import*.
-3. *Framework Preset*: **Other** → *Deploy*.
-4. Cada `git push` a `main` vuelve a publicar el sitio.
