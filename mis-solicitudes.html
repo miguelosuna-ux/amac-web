@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulta el estatus de tus solicitudes de empleo en AMAC.">
+  <title>Mis solicitudes | AMAC Empleo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <script src="js/contraste.js" defer></script>
+</head>
+<body>
+  <a class="saltar-contenido" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <span>AMAC Empleo</span>
+      </a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a href="index.html">Vacantes</a></li>
+          <li><a href="mis-solicitudes.html" aria-current="page">Mis solicitudes</a></li>
+          <li><a href="empresa-vacantes.html">Empresas</a></li>
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+      <a class="boton boton--ayuda" href="tel:+528112345678">
+        <img class="icono" src="img/iconos/telefono-blanco.svg" alt="" width="24" height="24">
+        <span class="boton__texto-corto">Ayuda</span>
+        <span class="boton__texto-largo">Ayuda: llamar a AMAC</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="principal" class="principal">
+    <div class="contenedor">
+      <div class="cabecera-pagina">
+        <h1>Mis solicitudes</h1>
+        <p class="texto-secundario">Aquí ves el estatus de cada trabajo al que te postulaste.</p>
+      </div>
+
+      <div class="aviso aviso--exito aviso-postulacion" id="enviada" role="status">
+        <img class="icono" src="img/iconos/exito.svg" alt="" width="24" height="24">
+        <div>
+          <p class="aviso__titulo"><strong>¡Tu solicitud fue enviada!</strong></p>
+          <p>Supermercados del Norte revisará tu información. Te avisaremos por teléfono o por correo.</p>
+        </div>
+      </div>
+
+      <div class="pila">
+        <section class="pila pila--compacta" aria-labelledby="titulo-activas">
+          <h2 class="titulo-seccion" id="titulo-activas">Tus solicitudes (4)</h2>
+          <ul class="lista-solicitudes">
+            <li>
+              <article class="tarjeta solicitud tarjeta--destacada">
+                <div class="solicitud__info">
+                  <h3 class="tarjeta__titulo">Cajero(a) de medio tiempo</h3>
+                  <p class="tarjeta-vacante__empresa">Supermercados del Norte</p>
+                  <ul class="datos">
+                    <li><img class="icono" src="img/iconos/calendario.svg" alt="" width="24" height="24"><span>Enviada el 27 de noviembre de 2026</span></li>
+                  </ul>
+                </div>
+                <div class="solicitud__acciones">
+                  <p class="etiqueta-estatus etiqueta-estatus--enviada"><span class="solo-lector">Estatus: </span>Enviada</p>
+                  <a class="boton boton--secundario" href="vacante.html">Ver vacante<span class="solo-lector">: Cajero(a) de medio tiempo</span></a>
+                  <button class="boton boton--peligro" type="button">Cancelar solicitud<span class="solo-lector">: Cajero(a) de medio tiempo</span></button>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="tarjeta solicitud">
+                <div class="solicitud__info">
+                  <h3 class="tarjeta__titulo">Recepcionista</h3>
+                  <p class="tarjeta-vacante__empresa">Clínica Santa Fe</p>
+                  <ul class="datos">
+                    <li><img class="icono" src="img/iconos/calendario.svg" alt="" width="24" height="24"><span>Enviada el 20 de noviembre de 2026</span></li>
+                  </ul>
+                  <p>La empresa está revisando tu información.</p>
+                </div>
+                <div class="solicitud__acciones">
+                  <p class="etiqueta-estatus etiqueta-estatus--revision"><span class="solo-lector">Estatus: </span>En revisión</p>
+                  <a class="boton boton--secundario" href="vacante.html">Ver vacante<span class="solo-lector">: Recepcionista</span></a>
+                  <button class="boton boton--peligro" type="button">Cancelar solicitud<span class="solo-lector">: Recepcionista</span></button>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="tarjeta solicitud">
+                <div class="solicitud__info">
+                  <h3 class="tarjeta__titulo">Asesor(a) de tienda</h3>
+                  <p class="tarjeta-vacante__empresa">Librería El Faro</p>
+                  <ul class="datos">
+                    <li><img class="icono" src="img/iconos/calendario.svg" alt="" width="24" height="24"><span>Enviada el 10 de noviembre de 2026</span></li>
+                  </ul>
+                  <p>¡Felicidades! La empresa te llamará para agendar una entrevista.</p>
+                </div>
+                <div class="solicitud__acciones">
+                  <p class="etiqueta-estatus etiqueta-estatus--aceptada"><span class="solo-lector">Estatus: </span>Aceptada</p>
+                  <a class="boton boton--secundario" href="vacante.html">Ver vacante<span class="solo-lector">: Asesor(a) de tienda</span></a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="tarjeta solicitud">
+                <div class="solicitud__info">
+                  <h3 class="tarjeta__titulo">Vigilante de caseta</h3>
+                  <p class="tarjeta-vacante__empresa">Residencial Las Cumbres</p>
+                  <ul class="datos">
+                    <li><img class="icono" src="img/iconos/calendario.svg" alt="" width="24" height="24"><span>Enviada el 2 de noviembre de 2026</span></li>
+                  </ul>
+                  <p>Esta vez no fuiste seleccionado(a). ¡Sigue buscando!</p>
+                </div>
+                <div class="solicitud__acciones">
+                  <p class="etiqueta-estatus etiqueta-estatus--rechazada"><span class="solo-lector">Estatus: </span>No seleccionada</p>
+                  <a class="boton boton--secundario" href="vacante.html">Ver vacante<span class="solo-lector">: Vigilante de caseta</span></a>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </section>
+
+        <section class="pila pila--compacta" aria-labelledby="titulo-canceladas">
+          <h2 class="titulo-seccion" id="titulo-canceladas">Solicitudes canceladas</h2>
+          <div class="tarjeta estado-vacio">
+            <img class="icono icono--grande" src="img/iconos/maletin.svg" alt="" width="24" height="24">
+            <p><strong>No has cancelado ninguna solicitud.</strong></p>
+            <p class="texto-secundario">Si cancelas una, aparecerá aquí.</p>
+            <a class="boton boton--secundario" href="index.html">Buscar más vacantes</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__columnas">
+        <section aria-labelledby="pie-amac">
+          <h2 class="pie__titulo" id="pie-amac">AMAC Empleo</h2>
+          <p>Bolsa de trabajo para personas adultas mayores en Nuevo León.</p>
+        </section>
+        <nav aria-labelledby="pie-enlaces">
+          <h2 class="pie__titulo" id="pie-enlaces">Enlaces</h2>
+          <ul class="pie__lista">
+            <li><a href="index.html">Ver vacantes</a></li>
+            <li><a href="registro-candidato.html">Crear mi cuenta</a></li>
+            <li><a href="registro-empresa.html">Registrar mi empresa</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="pie-ayuda">
+          <h2 class="pie__titulo" id="pie-ayuda">¿Necesitas ayuda?</h2>
+          <ul class="pie__lista">
+            <li><a href="tel:+528112345678">Llama al 81&nbsp;1234&nbsp;5678</a></li>
+            <li>Lunes a viernes, de 9:00 a 17:00</li>
+            <li><button type="button" class="boton-contraste" aria-pressed="false">Alto contraste</button></li>
+          </ul>
+        </section>
+      </div>
+      <p class="pie__legal">© 2026 AMAC · Proyecto escolar OT2026-WEB</p>
+    </div>
+  </footer>
+</body>
+</html>

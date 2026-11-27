@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Regístrate en AMAC Empleo para postularte a vacantes.">
+  <title>Crear cuenta de candidato | AMAC Empleo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <script src="js/contraste.js" defer></script>
+</head>
+<body>
+  <a class="saltar-contenido" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <span>AMAC Empleo</span>
+      </a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a href="index.html">Vacantes</a></li>
+          <li><a href="mis-solicitudes.html">Mis solicitudes</a></li>
+          <li><a href="empresa-vacantes.html">Empresas</a></li>
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+      <a class="boton boton--ayuda" href="tel:+528112345678">
+        <img class="icono" src="img/iconos/telefono-blanco.svg" alt="" width="24" height="24">
+        <span class="boton__texto-corto">Ayuda</span>
+        <span class="boton__texto-largo">Ayuda: llamar a AMAC</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="principal" class="principal">
+    <div class="contenedor">
+      <div class="angosto">
+        <div class="cabecera-pagina">
+          <h1>Crea tu cuenta</h1>
+          <p class="texto-secundario">Solo te pedimos lo necesario. Los campos con <span class="obligatorio">*</span> son obligatorios.</p>
+        </div>
+
+        <form class="pila" action="index.html" method="get">
+          <fieldset class="grupo-campos">
+            <legend>1. Datos personales</legend>
+            <div class="campo-formulario">
+              <label for="nombre">Nombre completo <span class="obligatorio" aria-hidden="true">*</span></label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+            </div>
+            <div class="campo-formulario">
+              <label for="nacimiento">Fecha de nacimiento <span class="obligatorio" aria-hidden="true">*</span></label>
+              <input type="date" id="nacimiento" name="nacimiento" autocomplete="bday" required>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-campos">
+            <legend>2. Contacto</legend>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="telefono">Teléfono <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" required aria-describedby="telefono-ayuda">
+                <p class="campo-formulario__ayuda" id="telefono-ayuda">Ejemplo: 81 2345 6789</p>
+              </div>
+              <div class="campo-formulario">
+                <label for="correo">Correo electrónico (opcional)</label>
+                <input type="email" id="correo" name="correo" autocomplete="email" aria-describedby="correo-ayuda">
+                <p class="campo-formulario__ayuda" id="correo-ayuda">Ejemplo: nombre@correo.com</p>
+              </div>
+            </div>
+            <fieldset class="grupo-opciones">
+              <legend>¿Cómo prefieres que te contacten? <span class="obligatorio" aria-hidden="true">*</span></legend>
+              <div class="opciones">
+                <label class="opcion"><input type="radio" name="contacto" value="llamada" checked> Llamada telefónica</label>
+                <label class="opcion"><input type="radio" name="contacto" value="whatsapp"> WhatsApp</label>
+                <label class="opcion"><input type="radio" name="contacto" value="correo"> Correo electrónico</label>
+              </div>
+            </fieldset>
+          </fieldset>
+
+          <fieldset class="grupo-campos">
+            <legend>3. Dirección</legend>
+            <div class="campo-formulario">
+              <label for="calle">Calle y número <span class="obligatorio" aria-hidden="true">*</span></label>
+              <input type="text" id="calle" name="calle" autocomplete="address-line1" required>
+            </div>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="colonia">Colonia <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="text" id="colonia" name="colonia" autocomplete="address-line2" required>
+              </div>
+              <div class="campo-formulario">
+                <label for="cp">Código postal <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="text" id="cp" name="cp" inputmode="numeric" autocomplete="postal-code" maxlength="5" required>
+              </div>
+            </div>
+            <div class="campo-formulario">
+              <label for="municipio">Municipio <span class="obligatorio" aria-hidden="true">*</span></label>
+              <select id="municipio" name="municipio" required>
+                <option value="">Selecciona tu municipio</option>
+                <option>Apodaca</option>
+                <option>García</option>
+                <option>General Escobedo</option>
+                <option>Guadalupe</option>
+                <option>Juárez</option>
+                <option>Monterrey</option>
+                <option>San Nicolás de los Garza</option>
+                <option>San Pedro Garza García</option>
+                <option>Santa Catarina</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-campos">
+            <legend>4. Experiencia</legend>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="area">Área en la que tienes experiencia <span class="obligatorio" aria-hidden="true">*</span></label>
+                <select id="area" name="area" required>
+                  <option value="">Selecciona un área</option>
+                  <option>Ventas y atención a clientes</option>
+                  <option>Oficina y administración</option>
+                  <option>Cocina y alimentos</option>
+                  <option>Seguridad y vigilancia</option>
+                  <option>Limpieza y mantenimiento</option>
+                  <option>Otra</option>
+                </select>
+              </div>
+              <div class="campo-formulario">
+                <label for="anios">Años de experiencia <span class="obligatorio" aria-hidden="true">*</span></label>
+                <select id="anios" name="anios" required>
+                  <option value="">Selecciona una opción</option>
+                  <option>Menos de 1 año</option>
+                  <option>1 a 5 años</option>
+                  <option>6 a 10 años</option>
+                  <option>Más de 10 años</option>
+                </select>
+              </div>
+            </div>
+            <div class="campo-formulario">
+              <label for="trabajos">Cuéntanos de tus trabajos anteriores (opcional)</label>
+              <textarea id="trabajos" name="trabajos" rows="4" aria-describedby="trabajos-ayuda"></textarea>
+              <p class="campo-formulario__ayuda" id="trabajos-ayuda">Ejemplo: Fui cajera 12 años en una tienda de ropa.</p>
+            </div>
+            <fieldset class="grupo-opciones">
+              <legend>¿Qué horario prefieres? <span class="obligatorio" aria-hidden="true">*</span></legend>
+              <div class="opciones">
+                <label class="opcion"><input type="radio" name="preferencia" value="manana" checked> Medio tiempo por la mañana</label>
+                <label class="opcion"><input type="radio" name="preferencia" value="tarde"> Medio tiempo por la tarde</label>
+                <label class="opcion"><input type="radio" name="preferencia" value="completo"> Tiempo completo</label>
+              </div>
+            </fieldset>
+          </fieldset>
+
+          <fieldset class="grupo-campos">
+            <legend>5. Tu contraseña</legend>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="contrasena">Contraseña <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="password" id="contrasena" autocomplete="new-password" minlength="8" required aria-describedby="contrasena-ayuda">
+                <p class="campo-formulario__ayuda" id="contrasena-ayuda">Usa mínimo 8 caracteres.</p>
+              </div>
+              <div class="campo-formulario">
+                <label for="contrasena2">Repite tu contraseña <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="password" id="contrasena2" autocomplete="new-password" minlength="8" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <label class="opcion"><input type="checkbox" name="terminos" required> Acepto el aviso de privacidad y los términos de uso de AMAC.</label>
+          <button class="boton boton--primario boton--bloque" type="submit">Crear mi cuenta</button>
+          <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__columnas">
+        <section aria-labelledby="pie-amac">
+          <h2 class="pie__titulo" id="pie-amac">AMAC Empleo</h2>
+          <p>Bolsa de trabajo para personas adultas mayores en Nuevo León.</p>
+        </section>
+        <nav aria-labelledby="pie-enlaces">
+          <h2 class="pie__titulo" id="pie-enlaces">Enlaces</h2>
+          <ul class="pie__lista">
+            <li><a href="index.html">Ver vacantes</a></li>
+            <li><a href="registro-candidato.html">Crear mi cuenta</a></li>
+            <li><a href="registro-empresa.html">Registrar mi empresa</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="pie-ayuda">
+          <h2 class="pie__titulo" id="pie-ayuda">¿Necesitas ayuda?</h2>
+          <ul class="pie__lista">
+            <li><a href="tel:+528112345678">Llama al 81&nbsp;1234&nbsp;5678</a></li>
+            <li>Lunes a viernes, de 9:00 a 17:00</li>
+            <li><button type="button" class="boton-contraste" aria-pressed="false">Alto contraste</button></li>
+          </ul>
+        </section>
+      </div>
+      <p class="pie__legal">© 2026 AMAC · Proyecto escolar OT2026-WEB</p>
+    </div>
+  </footer>
+</body>
+</html>

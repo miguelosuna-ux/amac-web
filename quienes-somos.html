@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce a AMAC, la bolsa de trabajo para personas adultas mayores.">
+  <title>Quiénes somos | AMAC Empleo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <script src="js/contraste.js" defer></script>
+</head>
+<body>
+  <a class="saltar-contenido" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <span>AMAC Empleo</span>
+      </a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a href="index.html">Vacantes</a></li>
+          <li><a href="mis-solicitudes.html">Mis solicitudes</a></li>
+          <li><a href="empresa-vacantes.html">Empresas</a></li>
+          <li><a href="quienes-somos.html" aria-current="page">Quiénes somos</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+      <a class="boton boton--ayuda" href="tel:+528112345678">
+        <img class="icono" src="img/iconos/telefono-blanco.svg" alt="" width="24" height="24">
+        <span class="boton__texto-corto">Ayuda</span>
+        <span class="boton__texto-largo">Ayuda: llamar a AMAC</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="principal" class="principal">
+    <div class="contenedor">
+      <div class="angosto pila">
+        <div class="cabecera-pagina">
+          <h1>Quiénes somos</h1>
+          <p class="texto-secundario">AMAC conecta a personas adultas mayores con empresas que valoran su experiencia.</p>
+        </div>
+        <section class="tarjeta" aria-labelledby="titulo-mision">
+          <h2 id="titulo-mision">Nuestra misión</h2>
+          <p>Que cada persona adulta mayor que quiera trabajar encuentre un empleo digno, seguro y cerca de su casa.</p>
+        </section>
+        <section class="tarjeta" aria-labelledby="titulo-como">
+          <h2 id="titulo-como">Cómo te ayudamos</h2>
+          <ul class="lista-texto">
+            <li>Revisamos que las empresas sean reales antes de que publiquen vacantes.</li>
+            <li>Te acompañamos por teléfono durante todo el proceso.</li>
+            <li>Damos talleres gratuitos para preparar entrevistas.</li>
+          </ul>
+        </section>
+        <section class="tarjeta" aria-labelledby="titulo-contacto">
+          <h2 id="titulo-contacto">Contacto</h2>
+          <ul class="datos">
+            <li><img class="icono" src="img/iconos/telefono.svg" alt="" width="24" height="24"><span><a href="tel:+528112345678">81&nbsp;1234&nbsp;5678</a></span></li>
+            <li><img class="icono" src="img/iconos/reloj.svg" alt="" width="24" height="24"><span>Lunes a viernes, de 9:00 a 17:00</span></li>
+            <li><img class="icono" src="img/iconos/ubicacion.svg" alt="" width="24" height="24"><span>Monterrey, Nuevo León</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__columnas">
+        <section aria-labelledby="pie-amac">
+          <h2 class="pie__titulo" id="pie-amac">AMAC Empleo</h2>
+          <p>Bolsa de trabajo para personas adultas mayores en Nuevo León.</p>
+        </section>
+        <nav aria-labelledby="pie-enlaces">
+          <h2 class="pie__titulo" id="pie-enlaces">Enlaces</h2>
+          <ul class="pie__lista">
+            <li><a href="index.html">Ver vacantes</a></li>
+            <li><a href="registro-candidato.html">Crear mi cuenta</a></li>
+            <li><a href="registro-empresa.html">Registrar mi empresa</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="pie-ayuda">
+          <h2 class="pie__titulo" id="pie-ayuda">¿Necesitas ayuda?</h2>
+          <ul class="pie__lista">
+            <li><a href="tel:+528112345678">Llama al 81&nbsp;1234&nbsp;5678</a></li>
+            <li>Lunes a viernes, de 9:00 a 17:00</li>
+            <li><button type="button" class="boton-contraste" aria-pressed="false">Alto contraste</button></li>
+          </ul>
+        </section>
+      </div>
+      <p class="pie__legal">© 2026 AMAC · Proyecto escolar OT2026-WEB</p>
+    </div>
+  </footer>
+</body>
+</html>

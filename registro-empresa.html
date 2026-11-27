@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registra tu empresa en AMAC para publicar vacantes.">
+  <title>Registrar empresa | AMAC Empleo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <script src="js/contraste.js" defer></script>
+</head>
+<body>
+  <a class="saltar-contenido" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        <span>AMAC Empleo</span>
+      </a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a href="index.html">Vacantes</a></li>
+          <li><a href="mis-solicitudes.html">Mis solicitudes</a></li>
+          <li><a href="empresa-vacantes.html">Empresas</a></li>
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+      <a class="boton boton--ayuda" href="tel:+528112345678">
+        <img class="icono" src="img/iconos/telefono-blanco.svg" alt="" width="24" height="24">
+        <span class="boton__texto-corto">Ayuda</span>
+        <span class="boton__texto-largo">Ayuda: llamar a AMAC</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="principal" class="principal">
+    <div class="contenedor">
+      <div class="angosto">
+        <div class="cabecera-pagina">
+          <h1>Registra tu empresa</h1>
+          <p class="texto-secundario">Publica vacantes y encuentra personal con experiencia. Los campos con <span class="obligatorio">*</span> son obligatorios.</p>
+        </div>
+
+        <form class="pila" action="empresa-vacantes.html" method="get">
+          <fieldset class="grupo-campos">
+            <legend>1. Datos de la empresa</legend>
+            <div class="campo-formulario">
+              <label for="empresa">Nombre de la empresa <span class="obligatorio" aria-hidden="true">*</span></label>
+              <input type="text" id="empresa" name="empresa" autocomplete="organization" required>
+            </div>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="rfc">RFC <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="text" id="rfc" name="rfc" maxlength="13" required aria-describedby="rfc-ayuda">
+                <p class="campo-formulario__ayuda" id="rfc-ayuda">Ejemplo: SNO850101AB1</p>
+              </div>
+              <div class="campo-formulario">
+                <label for="giro">Giro de la empresa <span class="obligatorio" aria-hidden="true">*</span></label>
+                <select id="giro" name="giro" required>
+                  <option value="">Selecciona un giro</option>
+                  <option>Comercio</option>
+                  <option>Salud</option>
+                  <option>Servicios</option>
+                  <option>Alimentos</option>
+                  <option>Industria</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+            <div class="campo-formulario">
+              <label for="municipio">Municipio <span class="obligatorio" aria-hidden="true">*</span></label>
+              <select id="municipio" name="municipio" required>
+                <option value="">Selecciona tu municipio</option>
+                <option>Apodaca</option>
+                <option>García</option>
+                <option>General Escobedo</option>
+                <option>Guadalupe</option>
+                <option>Juárez</option>
+                <option>Monterrey</option>
+                <option>San Nicolás de los Garza</option>
+                <option>San Pedro Garza García</option>
+                <option>Santa Catarina</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-campos">
+            <legend>2. Persona de contacto</legend>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="contacto">Nombre completo <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="text" id="contacto" name="contacto" autocomplete="name" required>
+              </div>
+              <div class="campo-formulario">
+                <label for="puesto">Puesto</label>
+                <input type="text" id="puesto" name="puesto" autocomplete="organization-title">
+              </div>
+              <div class="campo-formulario">
+                <label for="telefono">Teléfono <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" required>
+              </div>
+              <div class="campo-formulario">
+                <label for="correo">Correo electrónico <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="email" id="correo" name="correo" autocomplete="email" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo-campos">
+            <legend>3. Acceso</legend>
+            <div class="campos-2">
+              <div class="campo-formulario">
+                <label for="contrasena">Contraseña <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="password" id="contrasena" autocomplete="new-password" minlength="8" required aria-describedby="contrasena-ayuda">
+                <p class="campo-formulario__ayuda" id="contrasena-ayuda">Usa mínimo 8 caracteres.</p>
+              </div>
+              <div class="campo-formulario">
+                <label for="contrasena2">Repite tu contraseña <span class="obligatorio" aria-hidden="true">*</span></label>
+                <input type="password" id="contrasena2" autocomplete="new-password" minlength="8" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="aviso aviso--info">
+            <img class="icono" src="img/iconos/info.svg" alt="" width="24" height="24">
+            <p>Revisaremos los datos de tu empresa en 1 a 2 días hábiles antes de que puedas publicar vacantes.</p>
+          </div>
+          <label class="opcion"><input type="checkbox" name="terminos" required> Acepto los términos y el aviso de privacidad.</label>
+          <button class="boton boton--primario boton--bloque" type="submit">Registrar mi empresa</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__columnas">
+        <section aria-labelledby="pie-amac">
+          <h2 class="pie__titulo" id="pie-amac">AMAC Empleo</h2>
+          <p>Bolsa de trabajo para personas adultas mayores en Nuevo León.</p>
+        </section>
+        <nav aria-labelledby="pie-enlaces">
+          <h2 class="pie__titulo" id="pie-enlaces">Enlaces</h2>
+          <ul class="pie__lista">
+            <li><a href="index.html">Ver vacantes</a></li>
+            <li><a href="registro-candidato.html">Crear mi cuenta</a></li>
+            <li><a href="registro-empresa.html">Registrar mi empresa</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="pie-ayuda">
+          <h2 class="pie__titulo" id="pie-ayuda">¿Necesitas ayuda?</h2>
+          <ul class="pie__lista">
+            <li><a href="tel:+528112345678">Llama al 81&nbsp;1234&nbsp;5678</a></li>
+            <li>Lunes a viernes, de 9:00 a 17:00</li>
+            <li><button type="button" class="boton-contraste" aria-pressed="false">Alto contraste</button></li>
+          </ul>
+        </section>
+      </div>
+      <p class="pie__legal">© 2026 AMAC · Proyecto escolar OT2026-WEB</p>
+    </div>
+  </footer>
+</body>
+</html>
