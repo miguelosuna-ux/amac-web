@@ -1,5 +1,6 @@
+https://amac-web-nine.vercel.app/index.html
 
-
+https://www.figma.com/design/xSOqU5MU2m8olzajoEnkPI/AMAC-%E2%80%93-Prototipo-UI--OT2026-WEB-?node-id=0-1&t=aQOPJVbDVxt7ZXXa-1
 
 
 ## Integrantes
